@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="pt-MZ">
 <head>
@@ -6,7 +7,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#101715">
 <meta name="description" content="Painel de controlo patrimonial MR MEGAS: caixa electrónico, stock de megas e crédito.">
-<link rel="icon" href="assets/mr-megas-logo.png" type="image/png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23193D30'/%3E%3Ctext x='32' y='44' font-size='38' font-family='Arial,sans-serif' font-weight='bold' fill='%2369D7A3' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 <title>Mr Megas | Controlo Patrimonial</title>
 <script src="script.js" defer></script>
@@ -14,46 +15,180 @@
 <body>
 <div class="ambient" aria-hidden="true"></div>
 <main class="container">
+
 <header class="header">
   <div class="identity">
-    <img src="assets/mr-megas-logo.png" alt="Logotipo oficial Mr Megas" class="logo" width="66" height="66">
-    <div class="brand"><span class="brand-name">MR MEGAS</span><h1>CONTROLO PATRIMONIAL</h1></div>
+    <div class="logo" aria-label="Ícone MR Megas" style="display:flex;align-items:center;justify-content:center;background:#193D30;color:#69D7A3;font-size:32px;font-weight:800;border:1px solid #356D54;border-radius:16px;width:66px;height:66px;flex-shrink:0;font-family:Arial,sans-serif;">M</div>
+    <div class="brand">
+      <span class="brand-name">MR MEGAS</span>
+      <h1>CONTROLO PATRIMONIAL</h1>
+    </div>
   </div>
   <span class="version"><span class="live-dot"></span> V1.0</span>
 </header>
+
 <section class="intro" aria-label="Introdução">
   <span class="kicker">VISÃO FINANCEIRA</span>
   <h2>Os teus recursos.<br><em>Num só lugar.</em></h2>
   <p>Introduz os valores actuais e descobre o activo operacional total do teu negócio.</p>
 </section>
+
 <div class="main-grid">
+
 <section class="panel data-panel" aria-labelledby="form-title">
-  <div class="section-title"><span class="section-icon" aria-hidden="true">↗</span><div><h2 id="form-title">Valores disponíveis</h2><p>Preenche os cinco campos abaixo.</p></div></div>
+  <div class="section-title">
+    <span class="section-icon" aria-hidden="true">↗</span>
+    <div>
+      <h2 id="form-title">Valores disponíveis</h2>
+      <p>Preenche os cinco campos abaixo.</p>
+    </div>
+  </div>
+
   <form id="form" novalidate>
     <div class="fields">
-      <div class="field"><label for="mpesa1">M-Pesa 1</label><div class="input-wrap"><input id="mpesa1" name="mpesa1" type="text" inputmode="decimal" autocomplete="off" placeholder="0,00" aria-describedby="error"><span>MT</span></div></div>
-      <div class="field"><label for="mpesa2">M-Pesa 2</label><div class="input-wrap"><input id="mpesa2" name="mpesa2" type="text" inputmode="decimal" autocomplete="off" placeholder="0,00" aria-describedby="error"><span>MT</span></div></div>
-      <div class="field"><label for="mmola">M-Mola</label><div class="input-wrap"><input id="mmola" name="mmola" type="text" inputmode="decimal" autocomplete="off" placeholder="0,00" aria-describedby="error"><span>MT</span></div></div>
-      <div class="field"><label for="megas">Stock de megas</label><div class="input-wrap"><input id="megas" name="megas" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="error"><span>MB</span></div></div>
-      <div class="field field-wide"><label for="credito">Saldo / Crédito disponível</label><div class="input-wrap"><input id="credito" name="credito" type="text" inputmode="decimal" autocomplete="off" placeholder="0,00" aria-describedby="error"><span>MT</span></div></div>
+
+      <div class="field">
+        <label for="mpesa1">M-Pesa 1</label>
+        <div class="input-wrap">
+          <input id="mpesa1" name="mpesa1" type="text" inputmode="decimal" autocomplete="off" placeholder="0,00" aria-describedby="error">
+          <span>MT</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="mpesa2">M-Pesa 2</label>
+        <div class="input-wrap">
+          <input id="mpesa2" name="mpesa2" type="text" inputmode="decimal" autocomplete="off" placeholder="0,00" aria-describedby="error">
+          <span>MT</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="mmola">M-Mola</label>
+        <div class="input-wrap">
+          <input id="mmola" name="mmola" type="text" inputmode="decimal" autocomplete="off" placeholder="0,00" aria-describedby="error">
+          <span>MT</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="megas">Stock de megas</label>
+        <div class="input-wrap">
+          <input id="megas" name="megas" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-describedby="error">
+          <span>MB</span>
+        </div>
+      </div>
+
+      <div class="field field-wide">
+        <label for="credito">Saldo / Crédito disponível</label>
+        <div class="input-wrap">
+          <input id="credito" name="credito" type="text" inputmode="decimal" autocomplete="off" placeholder="0,00" aria-describedby="error">
+          <span>MT</span>
+        </div>
+      </div>
+
     </div>
-    <div class="rates" aria-label="Custos fixos de aquisição"><div><span>Custo de aquisição por GB</span><strong>17,20 MT</strong></div><div><span>Custo por 1 MT de crédito</span><strong>0,80 MT</strong></div></div>
-    <button class="primary" type="submit"><span aria-hidden="true">▦</span> CALCULAR ACTIVO TOTAL <span aria-hidden="true">→</span></button>
+
+    <div class="rates" aria-label="Custos fixos de aquisição">
+      <div>
+        <span>Custo de aquisição por GB</span>
+        <strong>17,20 MT</strong>
+      </div>
+      <div>
+        <span>Custo por 1 MT de crédito</span>
+        <strong>0,80 MT</strong>
+      </div>
+    </div>
+
+    <button class="primary" type="submit">
+      <span aria-hidden="true">▦</span>
+      CALCULAR ACTIVO TOTAL
+      <span aria-hidden="true">→</span>
+    </button>
+
     <p class="error" id="error" role="alert"></p>
   </form>
 </section>
+
 <section class="panel results-panel" aria-labelledby="results-title">
-  <div class="section-title"><span class="section-icon" aria-hidden="true">◈</span><div><h2 id="results-title">Resultado financeiro</h2><p>Composição do activo operacional.</p></div></div>
-  <div class="total-card" aria-live="polite"><div class="total-card-top"><span>ACTIVO OPERACIONAL TOTAL</span><span class="total-icon" aria-hidden="true">◈</span></div><div class="total-amount" id="total">0,00 <small>MT</small></div><div class="status" id="status"><span class="status-dot"></span> À espera dos valores</div></div>
-  <div class="breakdown" aria-label="Detalhes do resultado">
-    <div class="break-item"><div class="break-head"><div><span class="break-label">Caixa electrónico</span><strong id="cash">0,00 MT</strong></div><span class="percent" id="cashPct">0%</span></div><div class="bar"><div class="bar-fill fill-cash" id="cashBar"></div></div></div>
-    <div class="break-item"><div class="break-head"><div><span class="break-label">Stock de megas</span><strong id="stock">0,00 MT</strong></div><span class="percent" id="stockPct">0%</span></div><div class="bar"><div class="bar-fill fill-stock" id="stockBar"></div></div></div>
-    <div class="break-item"><div class="break-head"><div><span class="break-label">Saldo / Crédito</span><strong id="credit">0,00 MT</strong></div><span class="percent" id="creditPct">0%</span></div><div class="bar"><div class="bar-fill fill-credit" id="creditBar"></div></div></div>
+  <div class="section-title">
+    <span class="section-icon" aria-hidden="true">◈</span>
+    <div>
+      <h2 id="results-title">Resultado financeiro</h2>
+      <p>Composição do activo operacional.</p>
+    </div>
   </div>
-  <div class="disclaimer"><span aria-hidden="true">ⓘ</span><p>Este valor representa os recursos disponíveis ao custo de aquisição. Não equivale ao lucro líquido e não desconta dívidas ou outras obrigações.</p></div>
+
+  <div class="total-card" aria-live="polite">
+    <div class="total-card-top">
+      <span>ACTIVO OPERACIONAL TOTAL</span>
+      <span class="total-icon" aria-hidden="true">◈</span>
+    </div>
+    <div class="total-amount" id="total">
+      0,00 <small>MT</small>
+    </div>
+    <div class="status" id="status">
+      <span class="status-dot"></span>
+      À espera dos valores
+    </div>
+  </div>
+
+  <div class="breakdown" aria-label="Detalhes do resultado">
+
+    <div class="break-item">
+      <div class="break-head">
+        <div>
+          <span class="break-label">Caixa electrónico</span>
+          <strong id="cash">0,00 MT</strong>
+        </div>
+        <span class="percent" id="cashPct">0%</span>
+      </div>
+      <div class="bar">
+        <div class="bar-fill fill-cash" id="cashBar"></div>
+      </div>
+    </div>
+
+    <div class="break-item">
+      <div class="break-head">
+        <div>
+          <span class="break-label">Stock de megas</span>
+          <strong id="stock">0,00 MT</strong>
+        </div>
+        <span class="percent" id="stockPct">0%</span>
+      </div>
+      <div class="bar">
+        <div class="bar-fill fill-stock" id="stockBar"></div>
+      </div>
+    </div>
+
+    <div class="break-item">
+      <div class="break-head">
+        <div>
+          <span class="break-label">Saldo / Crédito</span>
+          <strong id="credit">0,00 MT</strong>
+        </div>
+        <span class="percent" id="creditPct">0%</span>
+      </div>
+      <div class="bar">
+        <div class="bar-fill fill-credit" id="creditBar"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="disclaimer">
+    <span aria-hidden="true">ⓘ</span>
+    <p>Este valor representa os recursos disponíveis ao custo de aquisição. Não equivale ao lucro líquido e não desconta dívidas ou outras obrigações.</p>
+  </div>
+
 </section>
 </div>
-<footer><span>© MR MEGAS · FINANÇAS</span><span>Calculadora local · Sem registo de dados</span></footer>
+
+<footer>
+  <span>© MR MEGAS · FINANÇAS</span>
+  <span>Calculadora local · Sem registo de dados</span>
+</footer>
+
 </main>
 </body>
 </html>
