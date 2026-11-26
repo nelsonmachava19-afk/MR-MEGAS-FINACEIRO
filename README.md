@@ -1,10 +1,10 @@
-# MR MEGAS — Controlo Patrimonial V1.0
+# MR MEGAS — Controlo Patrimonial V1.1
 
-Painel financeiro estático, responsivo, em dark mode com tons verde-esmeralda. Usa o logotipo oficial fornecido.
+Painel financeiro estático, responsivo, em dark mode com tons verde-esmeralda. Usa um ícone M minimalista que não depende de imagens externas.
 
 ## Fórmulas
 
-- **Caixa electrónico:** M-Pesa 1 + M-Pesa 2 + M-Mola
+- **Caixa electrónico:** M-Pesa 1 + M-Pesa 2 + eMola
 - **Stock:** (MB disponíveis ÷ 1024) × 17,20 MT
 - **Saldo / Crédito:** saldo nominal disponível em MT × 0,80
 - **Activo operacional total:** Caixa + Stock + Crédito
@@ -21,7 +21,7 @@ Abrir `index.html` no navegador, preencher os cinco campos e clicar em **CALCULA
 
 1. Criar um repositório (por exemplo `mr-megas-controlo-patrimonial`).
 2. Seleccionar **Add file → Upload files**.
-3. Enviar `index.html`, `styles.css`, `script.js` e a pasta `assets/` com o logotipo.
+3. Enviar `index.html`, `styles.css`, `script.js` e `README.md`.
 4. Fazer **Commit changes**.
 
 ## Deploy na Vercel
@@ -41,8 +41,15 @@ mr-megas-controlo-patrimonial-v1/
 ├── styles.css
 ├── script.js
 ├── README.md
-└── assets/
-    └── mr-megas-logo.png
+(sem pasta de imagens necessária)
 ```
 
 Não requer Node.js, Supabase ou pagamentos recorrentes para funcionar localmente.
+
+## Actualização V1.1
+
+- M-Pesa 1 e M-Pesa 2 lado a lado; eMola na linha seguinte; Stock de megas e Saldo / Crédito lado a lado.
+- Ícone M minimalista integrado no próprio HTML (sem imagem externa).
+- Botão **EXPORTAR RESULTADO EM PNG**: depois de calcular, guarda apenas o relatório do activo total, parcelas, percentagens e barras com data/hora de Maputo.
+- A imagem PNG é criada localmente no navegador usando Canvas, sem servidores, bibliotecas externas ou armazenamento automático.
+- Para actualizar um repositório existente, substituir os quatro ficheiros da raiz pelos quatro ficheiros desta versão. Ficheiros antigos na pasta `assets` deixam de ser necessários.
